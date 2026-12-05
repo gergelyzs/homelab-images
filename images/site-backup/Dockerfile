@@ -9,7 +9,7 @@
 FROM alpine:3.25
 
 # renovate: datasource=github-releases depName=wp-cli/wp-cli
-ARG WP_CLI_VERSION=v2.12.0
+ARG WP_CLI_VERSION=v3.0.1
 
 RUN apk add --no-cache \
       bash ca-certificates coreutils curl findutils gzip jq lftp mariadb-client \
